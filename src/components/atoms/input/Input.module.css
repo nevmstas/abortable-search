@@ -1,0 +1,40 @@
+.wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.left {
+  position: absolute;
+  left: 10px;
+  font-size: 16px;
+  color: var(--ring);
+  z-index: 1;
+  text-shadow: 0 0 8px rgba(0, 255, 136, 0.5);
+}
+
+.right {
+  position: absolute;
+  right: 8px;
+  display: flex;
+  gap: 6px;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 36px 10px 32px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  outline: none;
+  font-size: 14px;
+  background: rgba(26, 26, 26, 0.8);
+  color: var(--fg);
+  backdrop-filter: blur(10px);
+  transition: all 0.2s ease;
+}
+
+.input:focus {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ring) 30%, transparent), 0 0 20px rgba(0, 255, 136, 0.2);
+  border-color: var(--ring);
+  background: rgba(26, 26, 26, 0.95);
+}
